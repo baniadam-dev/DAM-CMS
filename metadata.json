@@ -1,0 +1,6 @@
+{
+  "name": "DAM CMS",
+  "description": "Central Management System untuk IP Cam & CCTV dengan live streaming multi-channel dan rekaman video.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

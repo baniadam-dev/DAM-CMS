@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">DAM CMS</string>
+    <string name="nav_monitor">Monitor</string>
+    <string name="nav_recordings">Rekaman</string>
+    <string name="nav_cameras">Kamera</string>
+    <string name="nav_settings">Setelan</string>
+    <string name="action_add_camera">Tambah Kamera</string>
+    <string name="action_load_demo">Muat Preset Demo</string>
+    <string name="status_live">LIVE</string>
+    <string name="status_buffering">MEMUAT</string>
+    <string name="status_offline">OFFLINE</string>
+    <string name="status_recording">REC</string>
+    <string name="action_back">Kembali</string>
+    <string name="about_title">Tentang Aplikasi</string>
+    <string name="about_logo_desc">Logo aplikasi DAM CMS</string>
+    <string name="about_tagline">Central Management System untuk IP Cam &amp; CCTV Multi-Channel dengan live streaming dan perekaman video.</string>
+    <string name="about_credits_heading">Pengembang Aplikasi</string>
+    <string name="about_credits_subtitle">Aplikasi DAM CMS ini dirancang dan dibangun bersama oleh:</string>
+    <string name="about_role_owner">Pemilik Produk &amp; Pengembang Utama</string>
+    <string name="about_collaborator_name">Asisten AI Gemini</string>
+    <string name="about_role_collaborator">Kolaborator Pengembangan &amp; Arsitektur</string>
+    <string name="about_features_heading">Kemampuan Utama</string>
+    <string name="about_all_rights_reserved">Seluruh hak cipta dilindungi.</string>
+</resources>
