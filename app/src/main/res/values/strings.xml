@@ -21,4 +21,8 @@
     <string name="about_role_collaborator">Kolaborator Pengembangan &amp; Arsitektur</string>
     <string name="about_features_heading">Kemampuan Utama</string>
     <string name="about_all_rights_reserved">Seluruh hak cipta dilindungi.</string>
+    <string name="about_github_label">GitHub • baniadam-dev</string>
+    <string name="about_github_url">https://github.com/baniadam-dev</string>
+    <string name="about_github_logo_desc">Logo GitHub, buka profil GitHub baniadam-dev</string>
+    <string name="about_github_open_error">Tidak dapat membuka tautan GitHub</string>
 </resources>
